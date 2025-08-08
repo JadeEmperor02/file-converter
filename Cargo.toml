@@ -1,0 +1,10 @@
+[package]
+name = "file-converter"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+printpdf = "0.8.2" 
+egui = "0.32.0"
+eframe = "0.32.0"
+rusttype = "0.9.3"

@@ -1,0 +1,3 @@
+Hello, Rust
+ this is a content written in rust!
+Rust is a systems programmin language that runs blazingly fast, prevents segfaults, and guarantees thread safety.
